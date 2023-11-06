@@ -1,3 +1,3 @@
 - Portfolio
-  - Guided Learning Project = (https://github.com/MadelineOngYingXuan/MadelineOngYingXuan.github.io/tree/bc1ba3cecc29a6dc7e53020404063fd1f2543336/Guided%20Learning%20Project)
+  - [[Guided Learning Project]] = (https://github.com/MadelineOngYingXuan/MadelineOngYingXuan.github.io/tree/bc1ba3cecc29a6dc7e53020404063fd1f2543336/Guided%20Learning%20Project)
   - Ciphers
