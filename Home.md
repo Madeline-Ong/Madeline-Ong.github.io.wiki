@@ -1,4 +1,6 @@
 # Madeline Ong Ying Xuan
 
-Pursuing a Diploma in Cybersecurity & Digital Forensics
+## Academics: 
+- Pursuing a Diploma in Cybersecurity & Digital Forensics
+- Completed O Levels (Including Computing)
 
