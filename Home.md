@@ -7,7 +7,7 @@
 - Pursuing a Diploma in Cybersecurity & Digital Forensics
 - Completed GCE O Levels 2021 (Including Computing)
 
-Technical Skills:
+## Technical Skills:
 - Proficient in Python programming and can understand coding syntax quickly
 - Created a secure web application using PHP
 - Able to use Excel formulas (such as IF, HLOOKUP, VLOOKUP, etc) to perform calculations and manipulate data
