@@ -2,10 +2,11 @@
 ## About me
 - An inquisitive critical thinker, who is always asking questions or doing research, striving to gain more and deeper knowledge in topics of interest.
 - I enjoy challenges and will always rise to them. When I am determined, I am rarely deterred from my path, ensuring that I will do my best to finish my task. 
+- If possible, I would use code to solve all problems. 
 
 ## Academics: 
 - Pursuing a Diploma in Cybersecurity & Digital Forensics
-- Completed GCE O Levels 2021 (Including Computing)
+- Completed GCE O Levels in 2021 (Includes Computing)
 
 ## Technical Skills:
 - Proficient in Python programming and can understand coding syntax quickly
