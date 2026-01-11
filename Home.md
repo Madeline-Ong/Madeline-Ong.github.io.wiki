@@ -5,7 +5,7 @@
 - If possible, I would use code to solve all problems. 
 
 ## Academics: 
-- Currently pursuing a Diploma in Cybersecurity & Digital Forensics
+- Obtained a Diploma in Cybersecurity & Digital Forensics
 - Completed GCE O Levels in 2021 (Includes Computing)
 
 ## Technical Skills:
