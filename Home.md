@@ -5,12 +5,12 @@
 - If possible, I would use code to solve all problems. 
 
 ## Academics
-- Obtained a Diploma in Cybersecurity & Digital Forensics
-- Completed GCE O Levels in 2021 (Includes Computing)
+- Obtained a Diploma in Cybersecurity & Digital Forensics in 2025.
+- Completed GCE O Levels in 2021 (Includes Computing).
 
 ## Technical Skills
-- Proficient in Python programming and can understand coding syntax quickly
-- Created a secure web application using PHP
-- Able to use Excel formulas (such as IF, HLOOKUP, VLOOKUP, etc) to perform calculations and manipulate data
+- Proficient in Python programming and can understand coding syntax quickly.
+- Created a secure web application using PHP.
+- Able to use Excel formulas (such as IF, HLOOKUP, VLOOKUP, etc) to perform calculations and manipulate data.
 
 
